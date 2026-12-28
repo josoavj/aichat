@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-3.24+-blue" alt="Flutter Version">
   <img src="https://img.shields.io/badge/Dart-3.5+-blue" alt="Dart Version">
-  <img src="https://img.shields.io/badge/IA-Gemini%201.5%20Flash-red" alt="API">
   <img src="https://img.shields.io/badge/Base%20de%20données-SQLite-orange" alt="DB">
   <img src="https://img.shields.io/badge/Plateforme-Android%20%7C%20Linux%20%7C%20Windows-green" alt="Platforms">
 </p>
